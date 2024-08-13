@@ -1,6 +1,12 @@
 # Portalkit Change log
 
-## Current 4.0.3 - SNAPSHOT 
+## Current 4.0.7 - SNAPSHOT 
+* https://github.com/anotheria/portalkit/pull/38
+
+## 4.0.6 - 2024-08-12
+* https://github.com/anotheria/portalkit/issues/37
+
+## 4.0.5 - abandoned.
 
 ## 4.0.2 - 2024-04-16
 * Minor improvements in Async-Brokers, Better handling of NOOP Packets.

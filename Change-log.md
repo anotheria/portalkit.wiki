@@ -3,6 +3,7 @@
 ## Current 4.0.7 - SNAPSHOT 
 * https://github.com/anotheria/portalkit/pull/38
 * https://github.com/anotheria/portalkit/pull/39
+* #44
 
 ## 4.0.6 - 2024-08-12
 * https://github.com/anotheria/portalkit/issues/37

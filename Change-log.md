@@ -1,6 +1,9 @@
 # Portalkit Change log
 
-## Current 4.2.2 - SNAPSHOT 
+## Current 4.2.3 - SNAPSHOT 
+
+## 4.2.2 - 2026-01-02
+* Updated broken dependency in pom which prevented depending projects from building.
 
 ## 4.2.1 - 2026-01-01
 * This release contains for the first time spring-data variations of services based on mongo-db.

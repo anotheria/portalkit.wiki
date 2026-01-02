@@ -1,6 +1,16 @@
 # Portalkit Change log
 
-## Current 4.0.7 - SNAPSHOT 
+## Current 4.2.2 - SNAPSHOT 
+
+## 4.2.1 - 2026-01-01
+* This release contains for the first time spring-data variations of services based on mongo-db.
+* Added option to force NO-SSL in mongo connections (AccountSettingsService and StorageService)
+* https://github.com/anotheria/portalkit/issues/50 - Port AuthenticationService to Spring-Data-with-Mongo
+* Port Accountservice to Spring-Data-with-Mongo
+* https://github.com/anotheria/portalkit/pull/47
+* https://github.com/anotheria/portalkit/issues/56 - Port ForeignIdService to Spring-Data-with-Mongo
+
+## 4.0.7 - 
 * https://github.com/anotheria/portalkit/pull/38
 * https://github.com/anotheria/portalkit/pull/39
 * https://github.com/anotheria/portalkit/issues/44

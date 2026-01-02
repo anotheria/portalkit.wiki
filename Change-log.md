@@ -10,7 +10,7 @@
 * https://github.com/anotheria/portalkit/pull/47
 * https://github.com/anotheria/portalkit/issues/56 - Port ForeignIdService to Spring-Data-with-Mongo
 
-## 4.0.7 - 
+## 4.1.0 - 2024-08-24
 * https://github.com/anotheria/portalkit/pull/38
 * https://github.com/anotheria/portalkit/pull/39
 * https://github.com/anotheria/portalkit/issues/44

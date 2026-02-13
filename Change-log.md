@@ -2,6 +2,9 @@
 
 ## Current 4.2.3 - SNAPSHOT 
 
+## 4.2.3 - 2026-02-13
+* https://github.com/anotheria/portalkit/issues/60
+
 ## 4.2.2 - 2026-01-02
 * Updated broken dependency in pom which prevented depending projects from building.
 

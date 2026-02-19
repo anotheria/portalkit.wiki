@@ -1,9 +1,13 @@
 # Portalkit Change log
 
-## Current 4.2.3 - SNAPSHOT 
+## Current 4.2.4 - SNAPSHOT 
+
+## 4.2.4 - 2026-02-19
+* Bugfix release for 4.2.3 
 
 ## 4.2.3 - 2026-02-13
 * https://github.com/anotheria/portalkit/issues/60
+* Broken release, do not use
 
 ## 4.2.2 - 2026-01-02
 * Updated broken dependency in pom which prevented depending projects from building.

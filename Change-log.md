@@ -1,6 +1,10 @@
 # Portalkit Change log
 
-## Current 4.2.4 - SNAPSHOT 
+## Current 4.2.6 - SNAPSHOT 
+
+## 4.2.5 - 2026-02-25
+* Add NullRelation cache to Relation Service to speed up RelationService.
+
 
 ## 4.2.4 - 2026-02-19
 * Bugfix release for 4.2.3 

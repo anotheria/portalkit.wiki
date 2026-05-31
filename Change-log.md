@@ -1,7 +1,13 @@
 # Portalkit Change log
 
-## Current 4.2.6 - SNAPSHOT 
+## Current 4.2.7 - SNAPSHOT 
 * https://github.com/anotheria/portalkit/issues/66
+
+## 4.2.6
+  - d4652046 — PostgreSQL JDBC driver upgrade to 42.7.11 (CVE fix, Dependabot #63)
+  - b8b5e2aa — Remove H2 dependency and H2-backed tests from all services
+  - 7f7ce4ef — Add AGENTS.md with project conventions and CLAUDE.md pointer
+  - e4f67e07 — kafka-clients upgrade to 3.9.2 (CVE fix, Dependabot #61/#62)
 
 ## 4.2.5 - 2026-02-25
 * Add NullRelation cache to Relation Service to speed up RelationService.

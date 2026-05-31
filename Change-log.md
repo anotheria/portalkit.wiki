@@ -1,7 +1,7 @@
 # Portalkit Change log
 
 ## Current 4.2.7 - SNAPSHOT 
-* https://github.com/anotheria/portalkit/issues/66
+* https://github.com/anotheria/portalkit/issues/66 - gRPC channel leak fix
 
 ## 4.2.6
   - d4652046 — PostgreSQL JDBC driver upgrade to 42.7.11 (CVE fix, Dependabot #63)

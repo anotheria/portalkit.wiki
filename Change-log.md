@@ -1,6 +1,7 @@
 # Portalkit Change log
 
 ## Current 4.2.6 - SNAPSHOT 
+* https://github.com/anotheria/portalkit/issues/66
 
 ## 4.2.5 - 2026-02-25
 * Add NullRelation cache to Relation Service to speed up RelationService.

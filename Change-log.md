@@ -1,6 +1,10 @@
 # Portalkit Change log
 
-## Current 4.2.7 - SNAPSHOT 
+## 4.2.8 - 2026-06-04
+* Version upgrade for ano-util to 4.0.5
+* ano-util 4.0.4 introduced security update for bcprov library. Unfortunately this upgrade broke PersonalDataService which uses blowfish with keys longer then 448 bits. ano-util 4.0.5 solves this, it uses forked BlowfishEngine without the limit.
+
+## 4.2.7 
 * https://github.com/anotheria/portalkit/issues/66 - gRPC channel leak fix
 
 ## 4.2.6

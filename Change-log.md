@@ -4,6 +4,13 @@
 * AuthenticationService (all three variants: classic, spring-mongo, spring-psql) got two additional auth token encryption algorithms: AES-GCM (shortcut "A") and ChaCha20-Poly1305 (shortcut "C"). Both are authenticated, so a manipulated token is rejected instead of being decrypted into something arbitrary, both use a fresh random nonce per token, so the same token encrypts to a different string every time, and both encode their output with base64url, which is link safe and roughly half as long as the blowfish hex form.
 * The phrase configured for one of the two new algorithms is stretched into a full entropy 256 bit key with PBKDF2WithHmacSHA256, so a human chosen phrase does not end up as the raw cipher key. Blowfish is unchanged. For a new setup generate the phrase randomly, e.g. with `openssl rand -base64 32`.
 * Nothing changes on upgrade. The default algorithm remains whatever the application configures in pk-auth.json, and every algorithm listed there stays available for decryption regardless of which one is the default. Switching "authenticationAlgorithm" to "A" therefore only affects newly issued tokens, already issued blowfish tokens keep validating as long as their entry stays in the config - no migration, nobody gets logged out.
+* Fixed the count method of the jdbc AuthTokenDAO and ForeignIdDAO, which counted a column "id" that does not exist in those tables, it is "accid".
+* MatchService uses three distinct cache configurations (owners, targets, matched) instead of pointing all three caches at the same config name.
+* Dependency updates: jackson-databind 2.15.3 -> 2.18.9, postgresql driver 42.7.11 -> 42.7.12 (https://github.com/anotheria/portalkit/pull/68).
+
+## 4.3.0 - 2026-07-24
+* Added accountservice-spring-psql, the spring-data-with-postgres variant of AccountService, for integration into spring-boot projects.
+* Added convenience methods for attribute handling to AccountSettingsAPI.
 
 ## 4.2.8 - 2026-06-04
 * Version upgrade for ano-util to 4.0.5

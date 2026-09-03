@@ -9,6 +9,7 @@
 * Dependency updates: jackson-databind 2.15.3 -> 2.18.9, postgresql driver 42.7.11 -> 42.7.12 (https://github.com/anotheria/portalkit/pull/68).
 
 ## 4.3.0 - 2026-07-24
+* MongoDB driver upgrade from 4.1.1/4.1.2 to 5.9.0, morphia from 2.4.3 to 2.5.0. The org.mongodb artifacts (core, sync, bson, reactivestreams, ...) are managed by mongodb-driver-bom now, so they always resolve to one consistent version, mongodb-driver-legacy is pinned to the same version separately because it is not part of the bom. Depending projects which pinned mongo driver artifacts on their side should drop those pins.
 * Added accountservice-spring-psql, the spring-data-with-postgres variant of AccountService, for integration into spring-boot projects.
 * Added convenience methods for attribute handling to AccountSettingsAPI.
 

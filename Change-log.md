@@ -1,5 +1,10 @@
 # Portalkit Change log
 
+## 4.3.1 - 2026-09-03
+* AuthenticationService (all three variants: classic, spring-mongo, spring-psql) got two additional auth token encryption algorithms: AES-GCM (shortcut "A") and ChaCha20-Poly1305 (shortcut "C"). Both are authenticated, so a manipulated token is rejected instead of being decrypted into something arbitrary, both use a fresh random nonce per token, so the same token encrypts to a different string every time, and both encode their output with base64url, which is link safe and roughly half as long as the blowfish hex form.
+* The phrase configured for one of the two new algorithms is stretched into a full entropy 256 bit key with PBKDF2WithHmacSHA256, so a human chosen phrase does not end up as the raw cipher key. Blowfish is unchanged. For a new setup generate the phrase randomly, e.g. with `openssl rand -base64 32`.
+* Nothing changes on upgrade. The default algorithm remains whatever the application configures in pk-auth.json, and every algorithm listed there stays available for decryption regardless of which one is the default. Switching "authenticationAlgorithm" to "A" therefore only affects newly issued tokens, already issued blowfish tokens keep validating as long as their entry stays in the config - no migration, nobody gets logged out.
+
 ## 4.2.8 - 2026-06-04
 * Version upgrade for ano-util to 4.0.5
 * ano-util 4.0.4 introduced security update for bcprov library. Unfortunately this upgrade broke PersonalDataService which uses blowfish with keys longer then 448 bits. ano-util 4.0.5 solves this, it uses forked BlowfishEngine without the limit.
